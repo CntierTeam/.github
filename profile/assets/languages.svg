@@ -1,0 +1,90 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="776"
+  height="164"
+  viewBox="0 0 776 164"
+  role="img"
+  aria-labelledby="title description"
+>
+  <title id="title">Java · Kotlin · Rust · Go</title>
+  <desc id="description">我们擅长的编程语言</desc>
+  <style>
+    .labels { fill: #2e405f; }
+@media (prefers-color-scheme: dark) { .labels { fill: #ebf5ff; } }
+  </style>
+  <defs>
+    <path
+      id="leaf"
+      d="M0 0Q6-17 28-17Q19 1 0 0Z"
+      fill="#bad581"
+      stroke="#354971"
+      stroke-width="2.5"
+      stroke-linejoin="round"
+    />
+    <path
+      id="star"
+      d="M0-13Q1-3 10 0Q1 3 0 13Q-1 3-10 0Q-1-3 0-13Z"
+      fill="#ffde92"
+      stroke="#354971"
+      stroke-width="2.4"
+      stroke-linejoin="round"
+    />
+  </defs>
+  <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path
+      d="M126 53Q196 2 249 52M329 55Q383 101 443 55M526 49Q584 1 644 53"
+      stroke="#8abec8"
+      stroke-width="3.2"
+      stroke-dasharray="3 10"
+    />
+    <use href="#leaf" transform="translate(184 61) scale(.82)" />
+    <use href="#star" transform="translate(386 49) scale(.8)" />
+    <use href="#leaf" transform="translate(595 60) scale(-.82 .82)" />
+    <g id="java" transform="translate(97 59)">
+      <circle r="50" fill="#e0f6ff" />
+      <g stroke="#33678c" stroke-width="4">
+        <path
+          d="M-26 3Q-37 10-6 11L15 9Q-15 14-22 9M-17 16Q-22 20-7 21Q7 22 16 19M-10 26Q-14 29 2 29L13 27M-23 25C-43 29-25 34-5 34Q19 34 27 30M17 5Q42-5 20 16M-20 0Q-6 4 9 0"
+        />
+      </g>
+      <path d="M-6-3C-33-22 11-24 6-41C16-26-14-22-6-3M5-3C-4-15 9-18 20-22Q6-15 10-9L9-5Z" fill="#ec754c" />
+    </g>
+    <g id="kotlin" transform="translate(291 59)">
+      <circle r="50" fill="#f0eaff" />
+      <path d="M-28-28H28L0 0 28 28H-28Z" fill="#7954bf" />
+      <path d="M-28-28H0L-28 0Z" fill="#7f8cef" />
+      <path d="M0-28H28L-28 28V0Z" fill="#bd59bc" />
+      <path d="M0-28H28L0 0Z" fill="#fe867b" />
+    </g>
+    <g id="rust" transform="translate(485 59)">
+      <circle r="50" fill="#ffeadf" />
+      <circle r="31" stroke="#9b4935" stroke-width="6" />
+      <circle r="34" stroke="#9b4935" stroke-width="7" stroke-dasharray="3.3 4.92" stroke-linecap="butt" />
+      <path
+        d="M-21-15H6C24-15 22-1 13 2Q17 3 17 9L22 9V15H14Q9 15 9 10Q9 4 4 4H-5V9H0V15H-21V9H-15V-9H-21ZM-5-9V-2H5Q10-2 10-6T4-9Z"
+        fill-rule="evenodd"
+        fill="#9b4935"
+      />
+    </g>
+    <g id="go" transform="translate(679 59)">
+      <circle r="50" fill="#d8f5f7" />
+      <g transform="translate(1 1) skewX(-10)" stroke="#138da8">
+        <path d="M-40-9H-27M-42-2H-30M-38 5H-32" stroke-width="3" />
+        <path d="M1-10C-5-18-23-15-23 0C-23 20 3 18 3-1H-8" stroke-width="7" stroke-linecap="butt" />
+        <circle cx="21" r="14" stroke-width="7" />
+      </g>
+    </g>
+  </g>
+  <g
+    class="labels"
+    text-anchor="middle"
+    font-family="Trebuchet MS, DejaVu Sans, sans-serif"
+    font-weight="bold"
+    font-size="30"
+  >
+    <text x="97" y="148">Java</text>
+    <text x="291" y="148">Kotlin</text>
+    <text x="485" y="148">Rust</text>
+    <text x="679" y="148">Go</text>
+  </g>
+</svg>
