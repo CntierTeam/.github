@@ -7,7 +7,7 @@
   aria-labelledby="title description"
 >
   <title id="title">Java · Kotlin · Rust · Go</title>
-  <desc id="description">我们擅长的编程语言</desc>
+  <desc id="description">Our core programming languages</desc>
   <style>
     .labels { fill: #2e405f; }
 @media (prefers-color-scheme: dark) { .labels { fill: #ebf5ff; } }

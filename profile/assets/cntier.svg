@@ -6,8 +6,11 @@
   role="img"
   aria-labelledby="title description"
 >
-  <title id="title">CNTier · 云上对局</title>
-  <desc id="description">蓝发玩家趴在草地方块上玩游戏，小猫伸爪去够手柄。远处的浮岛上，瀑布落入云海。</desc>
+  <title id="title">CNTier · A Game Above the Clouds</title>
+  <desc id="description">
+    A blue-haired player lies on a grassy block as a kitten reaches for the gamepad. A waterfall spills from a
+    distant island into the clouds.
+  </desc>
   <path fill="#9fdde6" d="M0 0h2172v724H0z" />
   <path
     fill="#b4d082"
